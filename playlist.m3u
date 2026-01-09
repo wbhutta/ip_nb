@@ -1,0 +1,170 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="Geo Super" tvg-name="Geo Super" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//613789839815f36d9dbd620734417e2b.jpg" group-title="Live TV",Geo Super
+http://10.15.237.10:1935/live/GEO SUPER.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Ten Sports HD" tvg-name="Ten Sports HD" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//33917c10ced58b6c7b59ed0878f7eb56.jpg" group-title="Live TV",Ten Sports HD
+http://10.15.237.10:1935/live/TEN SPORTS HD.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PTV Sports HD" tvg-name="PTV Sports HD" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//ecf6f963669bac4c430be60f4cba63a7.jpg" group-title="Live TV",PTV Sports HD
+http://10.15.237.10:1935/live/PTV SPORTS HD.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Hum Masala" tvg-name="Hum Masala" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//5c9da7c6dfefefef698b84d18f62e008.jpg" group-title="Live TV",Hum Masala
+http://10.15.237.10:1935/live/HUM MASALA.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="8XM" tvg-name="8XM" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//8a7c7dc2abc430300dde524feee7b5ea.jpg" group-title="Live TV",8XM
+http://10.15.237.10:1935/live/8XM.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Karbala TV" tvg-name="Karbala TV" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//865ed8024dff084ca4a2650dc6552d35.jpg" group-title="Live TV",Karbala TV
+http://10.15.237.10:1935/live/KARBALA TV.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Al Sunnah HD" tvg-name="Al Sunnah HD" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//5fced6a7b6b32bd3bd4baab73e1dc837.jpg" group-title="Live TV",Al Sunnah HD
+http://10.15.237.10:1935/live/AL SUNNAH HD.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Al Quran ul Kareem" tvg-name="Al Quran ul Kareem" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//42a76a603e566623689402f543470452.jpg" group-title="Live TV",Al Quran ul Kareem
+http://10.15.237.10:1935/live/AL QURAN HD.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ARY QTV" tvg-name="ARY QTV" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//1c4814daa8d93a3a28989d0d98799d38.jpg" group-title="Live TV",ARY QTV
+http://10.15.237.10:1935/live/ARY QTV.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Madani Channel" tvg-name="Madani Channel" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//4a76985a369e98c4426ebd9b922994c0.jpg" group-title="Live TV",Madani Channel
+http://10.15.237.10:1935/live/MADANI CHANNEL.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NAT Geo Wild HD" tvg-name="NAT Geo Wild HD" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//4b2bd1d17f279ab369900a1a26a0f4ed.jpg" group-title="Live TV",NAT Geo Wild HD
+http://10.15.237.10:1935/live/NAT GEO WILD HD.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="National Geographic" tvg-name="National Geographic" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//5f3e3190d5f2fec398338400127531d6.jpg" group-title="Live TV",National Geographic
+http://10.15.237.10:1935/live/NATIONAL GEOGRAPHIC HD.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Nick Jr ." tvg-name="Nick Jr ." tvg-logo="http://islamabad.streamhome.co/uploads/webtv//cde0fb28382f31f98814b60a439d5b49.jpg" group-title="Live TV",Nick Jr .
+http://10.15.237.10:1935/live/NICK JUNIOR.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Baby TV" tvg-name="Baby TV" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//36964b4c25fe47bf1760f5c95104b57e.jpg" group-title="Live TV",Baby TV
+http://10.15.237.10:1935/live/BABY TV.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Cartoon Network" tvg-name="Cartoon Network" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//b1aad8f675df64d7190d924c07aef743.jpg" group-title="Live TV",Cartoon Network
+http://10.15.237.10:1935/live/CARTOON NETWORK.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ATV" tvg-name="ATV" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//2bb0962de502fdf10f1ac55c3fc94ec6.jpg" group-title="Live TV",ATV
+http://10.15.237.10:1935/live/ATV.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="A Plus" tvg-name="A Plus" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//1a5b71e98604f12c4c88d9de08478fe6.jpg" group-title="Live TV",A Plus
+http://10.15.237.10:1935/live/A-PLUS.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PTV National" tvg-name="PTV National" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//99833a3a7446139f6ba69e716c935a99.jpg" group-title="Live TV",PTV National
+http://10.15.237.10:1935/live/PTV NATIONAL.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Hum Sitaray" tvg-name="Hum Sitaray" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//13323580902f1a0ee4ad0b2af20ca7eb.jpg" group-title="Live TV",Hum Sitaray
+http://10.15.237.10:1935/live/HUM SITARAY.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Geo Kahani" tvg-name="Geo Kahani" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//33c611e4ed8599f902d0e98b69caa96f.jpg" group-title="Live TV",Geo Kahani
+http://10.15.237.10:1935/live/GEO KAHANI.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Aaj Entertainment" tvg-name="Aaj Entertainment" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//e87dd752412a5f687b1107358a51fe53.jpg" group-title="Live TV",Aaj Entertainment
+http://10.15.237.10:1935/live/AAJ ENTERTAINMENT.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PTV Home" tvg-name="PTV Home" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//e75638fbb25f89439b9a141d5761dca7.jpg" group-title="Live TV",PTV Home
+http://10.15.237.10:1935/live/PTV HOME.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ARY Zindagi" tvg-name="ARY Zindagi" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//ae5231f0887b84c34883e1f5c3f14ebb.jpg" group-title="Live TV",ARY Zindagi
+http://10.15.237.10:1935/live/ARY ZINDAGI.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TV One" tvg-name="TV One" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//5e052c17daf7ae32473765fd07d8348b.jpg" group-title="Live TV",TV One
+http://10.15.237.10:1935/live/TV ONE.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BOL Entertainment" tvg-name="BOL Entertainment" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//408129b124220f2b338d72dc4123142b.jpg" group-title="Live TV",BOL Entertainment
+http://10.15.237.10:1935/live/BOL ENTERTAINMENT HD.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Geo Entertainment" tvg-name="Geo Entertainment" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//e7e7892d78a653c5da05eef061f500a2.jpg" group-title="Live TV",Geo Entertainment
+http://10.15.237.10:1935/live/GEO ENTERTAINMENT.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ARY Digital" tvg-name="ARY Digital" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//4ece0cfdd12d7a2489f0ccbf1336f9e2.jpg" group-title="Live TV",ARY Digital
+http://10.15.237.10:1935/live/ARY DIGITAL.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Express Entertainment" tvg-name="Express Entertainment" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//3763034095c6fe84756d31c95497574b.jpg" group-title="Live TV",Express Entertainment
+http://10.15.237.10:1935/live/EXPRESS ENTERTAINMENT HD.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Hum TV HD" tvg-name="Hum TV HD" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//2c5b0c4ea6e774535511d2252726d85b.jpg" group-title="Live TV",Hum TV HD
+http://10.15.237.10:1935/live/HUM TV HD.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BBC World News" tvg-name="BBC World News" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//49d15e322fb63498b77ebf33bfe8bfa3.jpg" group-title="Live TV",BBC World News
+http://10.15.237.10:1935/live/BBC WORLD NEWS.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Al Jazeera News" tvg-name="Al Jazeera News" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//0489035ed6bbde59510dfaa00480b8c4.jpg" group-title="Live TV",Al Jazeera News
+http://10.15.237.10:1935/live/AL JAZEERA.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Bloomberg" tvg-name="Bloomberg" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//b63650e0c8e782b9cc44a601c44c6ee5.jpg" group-title="Live TV",Bloomberg
+http://10.15.237.10:1935/live/BLOOMBERG.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PTV News HD" tvg-name="PTV News HD" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//99ae7c047e5b4e8d5b923774323558a1.jpg" group-title="Live TV",PTV News HD
+http://10.15.237.10:1935/live/PTV NEWS.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="92 News HD" tvg-name="92 News HD" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//e510901d740675f36dbef8795b13584c.jpg" group-title="Live TV",92 News HD
+http://10.15.237.10:1935/live/92 NEWS HD.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="News One" tvg-name="News One" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//20e654718f264597373b44365e281586.jpg" group-title="Live TV",News One
+http://10.15.237.10:1935/live/NEWS ONE.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Bol News HD" tvg-name="Bol News HD" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//d12a5faf95351fbb449c896f0274b3fe.jpg" group-title="Live TV",Bol News HD
+http://10.15.237.10:1935/live/BOL NEWS HD.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Hum News HD" tvg-name="Hum News HD" tvg-logo="http://islamabad.streamhome.co/uploads/webtv//644065628c91e318ed3a32d325ddd1a0.jpg" group-title="Live TV",Hum News HD
+http://10.15.237.10:1935/live/HUM NEWS HD.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ARY News" tvg-name="ARY News" tvg-logo="http://islamabad.streamhome.co/uploads/webtv/News/cd43375470bd5fbd32e079bdbe9eaeea.jpg" group-title="Live TV",ARY News
+http://10.15.237.10:1935/live/ARY NEWS.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="365 NEWS HD" tvg-name="365 NEWS HD" tvg-logo="http://islamabad.streamhome.co/uploads/webtv/News/a650b3ea62bf35a6d091489dc1cc4be8.jpg" group-title="Live TV",365 NEWS HD
+http://10.15.237.10:1935/live/365 NEWS HD.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AAJ NEWS" tvg-name="AAJ NEWS" tvg-logo="http://islamabad.streamhome.co/uploads/webtv/News/29a2863b57a38bdb5ce0679a2319b4bb.jpg" group-title="Live TV",AAJ NEWS
+http://10.15.237.10:1935/live/AAJ NEWS.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AAN TV" tvg-name="AAN TV" tvg-logo="http://islamabad.streamhome.co/uploads/webtv/Entertainment/de89c4ce1db2451092daf4e1f2a1a530.jpg" group-title="Live TV",AAN TV
+http://10.15.237.10:1935/live/AAN TV.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="APNA CHANNEL" tvg-name="APNA CHANNEL" tvg-logo="http://islamabad.streamhome.co/uploads/webtv/Entertainment/f824ad1b71a01b482bd0f36e1bff75fd.jpg" group-title="Live TV",APNA CHANNEL
+http://10.15.237.10:1935/live/APNA CHANNEL.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ARRAHMAN ARRAHEEM" tvg-name="ARRAHMAN ARRAHEEM" tvg-logo="http://islamabad.streamhome.co/uploads/webtv/Religous/080ba7ba45a1b45fe23fbf6f0e96d07f.jpg" group-title="Live TV",ARRAHMAN ARRAHEEM
+http://10.15.237.10:1935/live/ARRAHMAN ARRAHEEM.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CHANNEL 24 HD" tvg-name="CHANNEL 24 HD" tvg-logo="http://islamabad.streamhome.co/uploads/webtv/News/56a1cd527bf72c786aaada0c6da0e2df.jpg" group-title="Live TV",CHANNEL 24 HD
+http://10.15.237.10:1935/live/CHANNEL 24 HD.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CNN" tvg-name="CNN" tvg-logo="http://islamabad.streamhome.co/uploads/webtv/News/e36adc9df5e58d2637cabd4180ddc839.jpg" group-title="Live TV",CNN
+http://10.15.237.10:1935/live/CNN.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="DAWN NEWS" tvg-name="DAWN NEWS" tvg-logo="http://islamabad.streamhome.co/uploads/webtv/News/a107a09630e9b7ef7924f83a97f5f6bf.jpg" group-title="Live TV",DAWN NEWS
+http://10.15.237.10:1935/live/DAWN NEWS.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="DUNYA NEWS HD" tvg-name="DUNYA NEWS HD" tvg-logo="http://islamabad.streamhome.co/uploads/webtv/News/b3c8013d316cc8b2616ab7f256802d91.jpg" group-title="Live TV",DUNYA NEWS HD
+http://10.15.237.10:1935/live/DUNYA NEWS HD.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="EXPRESS NEWS" tvg-name="EXPRESS NEWS" tvg-logo="http://islamabad.streamhome.co/uploads/webtv/News/8787ceb7417b9b1a92bda1d7b704bc30.jpg" group-title="Live TV",EXPRESS NEWS
+http://10.15.237.10:1935/live/EXPRESS NEWS.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="GEO NEWS" tvg-name="GEO NEWS" tvg-logo="http://islamabad.streamhome.co/uploads/webtv/News/d6364cc8d986f3046fef8ca03e3c41b9.jpg" group-title="Live TV",GEO NEWS
+http://10.15.237.10:1935/live/GEO NEWS.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="GREEN ENTERTAINMENT HD" tvg-name="GREEN ENTERTAINMENT HD" tvg-logo="http://islamabad.streamhome.co/uploads/webtv/Entertainment/bb745ff59a3b92d73bd0eb5aad538c00.jpg" group-title="Live TV",GREEN ENTERTAINMENT HD
+http://10.15.237.10:1935/live/GREEN ENTERTAINMENT HD.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="GTV NEWS HD" tvg-name="GTV NEWS HD" tvg-logo="http://islamabad.streamhome.co/uploads/webtv/News/a82606446b9046108b50e40b3d98360c.jpg" group-title="Live TV",GTV NEWS HD
+http://10.15.237.10:1935/live/GTV NEWS HD.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="KHYBER NEWS" tvg-name="KHYBER NEWS" tvg-logo="http://islamabad.streamhome.co/uploads/webtv/News/6a7dd2da0f9124e3b89d221156597b1a.jpg" group-title="Live TV",KHYBER NEWS
+http://10.15.237.10:1935/live/KHYBER NEWS.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NEO NEWS HD" tvg-name="NEO NEWS HD" tvg-logo="http://islamabad.streamhome.co/uploads/webtv/News/fdcadc0dc3080285f0e5e24a3f2b235f.jpg" group-title="Live TV",NEO NEWS HD
+http://10.15.237.10:1935/live/NEO NEWS HD.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Pakistan TV" tvg-name="Pakistan TV" tvg-logo="http://islamabad.streamhome.co/uploads/webtv/News/8df74fd8620f8c0113d1e558eb375a26.png" group-title="Live TV",Pakistan TV
+http://10.15.237.10:1935/live/Pakistan TV.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SAMAA TV" tvg-name="SAMAA TV" tvg-logo="http://islamabad.streamhome.co/uploads/webtv/News/1dda51739f1ae438aceac8843ff11b9c.jpg" group-title="Live TV",SAMAA TV
+http://10.15.237.10:1935/live/SAMAA TV.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SUNO TV" tvg-name="SUNO TV" tvg-logo="http://islamabad.streamhome.co/uploads/webtv/News/85d3b1f6aacc38aeb02fd596f186fa66.jpg" group-title="Live TV",SUNO TV
+http://10.15.237.10:1935/live/SUNO TV.stream/playlist.m3u8
+
